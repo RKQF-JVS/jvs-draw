@@ -1,6 +1,9 @@
 # JVS-Draw 
 
 这是一个基于 Vue 3 + TypeScript + Vite 构建的 **jvs-draw** 插件项目。
+
+体验地址：https://draw.bctools.cn
+
 ![输入图片说明](image.png)
 
 ## 项目特点
