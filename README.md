@@ -70,7 +70,7 @@ npm run dev
 
 联系商务
 
-![输入图片说明](img/%E8%B0%AD%E4%BA%AC.png)
+![输入图片说明](public/img/2024-11-191043518578273193984-image.png)
 
 官网：http://www.bctools.cn/
 
