@@ -67,3 +67,13 @@ npm run dev
 技术交流与商务支持
 
 ![输入图片说明](public/img/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260330095553_263_235.png)
+
+联系商务
+
+![输入图片说明](img/%E8%B0%AD%E4%BA%AC.png)
+
+官网：http://www.bctools.cn/
+
+邮箱：13983607003@139.com
+
+微信：ruanjbz
