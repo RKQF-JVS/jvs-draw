@@ -50,18 +50,25 @@ npm run dev
 本项目遵循 MIT 协议。
 
 我们除了提供本项目，相关的项目演示地址如下：
+
 - 管理平台（含管理平台）：https://frame.bctools.cn/
 - 低代码开发平台：https://app.bctools.cn/
 - 数据智仓（数据分析平台）：http://bi.bctools.cn/
-- 企业文档：http://knowledge.bctools.cn/
-- 企业计划（项目管理）：http://teamwork.bctools.cn/
-- 企业邮筒（Web邮箱客户端）：http://mailbox.bctools.cn/
+- 物联网平台：http://iot.bctools.cn/
+- AI套件：https://ai.bctools.cn/
 - 规则引擎：http://rules.bctools.cn/
 - 逻辑引擎：http://logic.bctools.cn/
-- 视频会议：http://meeting.bctools.cn/
 - APS（智能排产）：https://aps.bctools.cn/
-- APS套件：https://ai.bctools.cn/
+- 视频会议：http://meeting.bctools.cn/
+- 企业文档：http://knowledge.bctools.cn/
+- 企业计划（项目管理）：http://teamwork.bctools.cn/
+- md编辑器插件：http://md.bctools.cn/
+- PPT编辑器插件：http://ppt.bctools.cn/
+- Excel编辑器插件：http://excel.bctools.cn/
+- 在线白板插件：http://draw.bctools.cn/
+- 企业邮筒（Web邮箱客户端）：http://mailbox.bctools.cn/
 - 智能调度：https://rss.bctools.cn
+- SPC：https://spc.bctools.cn
 
 试用账号：微信扫码即可登陆，如需要账号密码试用，请二维码联系我们
 技术交流与商务支持
