@@ -73,7 +73,8 @@ npm run dev
 试用账号：微信扫码即可登陆，如需要账号密码试用，请二维码联系我们
 技术交流与商务支持
 
-![输入图片说明](public/img/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261117172047_92_98.png)
+<img width="212" height="340" alt="微信图片_20261208090729_112_98" src="https://github.com/user-attachments/assets/0d1c95ff-dc1f-46e9-ab2a-1e0b536e60df" />
+
 
 联系商务
 
