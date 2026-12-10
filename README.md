@@ -78,7 +78,8 @@ npm run dev
 
 联系商务
 
-![输入图片说明](public/img/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261109113305_84_98.png)
+<img width="266" height="362" alt="微信图片_20261109113305_84_98" src="https://github.com/user-attachments/assets/3e59894a-fb74-4333-a288-4041d02a334b" />
+
 
 官网：http://www.bctools.cn/
 
